@@ -18,6 +18,9 @@ A voice agent that answers a dental clinic's phone in Spanish and English. Repli
 **[conversation-intelligence-engine](https://github.com/anderescaray/conversation-intelligence-engine)**<br>
 Customer calls in; intent, sentiment and a summary out. Personal data is redacted before any LLM sees it. About 2 s and $0.002 per conversation.
 
+**[opo-estudio](https://opo-estudio.anderescaray1.workers.dev/)**<br>
+A study app I started to help my girlfriend prepare for Spain's public nursing exam. She and a few friends are testing it while I polish the details; not public yet.
+
 **[ambulancias-navarra](https://github.com/anderescaray/ambulancias-navarra)**<br>
 Where to put the ambulance bases so they get everywhere faster. Constrained optimization and simulated annealing.
 
